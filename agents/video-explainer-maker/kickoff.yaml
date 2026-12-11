@@ -1,0 +1,8 @@
+# Test run for the video explainer maker (the Console's sample message).
+# Not an `ant apply` resource (no top-level `type:`). Send it with `ant beta:sessions:events send` (see README).
+events:
+  - type: user.message
+    content:
+      - type: text
+        text: |-
+          Make a 30-second explainer video on how a QR code still scans with a corner torn off.
