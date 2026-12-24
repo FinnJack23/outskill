@@ -1,0 +1,6 @@
+# Open web access for research (no credentials are stored in this agent)
+name: web-research
+config:
+  type: cloud
+  networking:
+    type: unrestricted

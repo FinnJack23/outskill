@@ -1,0 +1,18 @@
+# Test run for the deep researcher: a question, then the outcome a grader scores the report against.
+# Not an `ant apply` resource (no top-level `type:`). Send it with `ant beta:sessions:events send` (see README).
+# Replace the question with your own.
+events:
+  - type: user.message
+    content:
+      - type: text
+        text: |-
+          What are the trade-offs between microVM sandboxes (such as Firecracker) and containers for running AI coding agents?
+  - type: user.define_outcome
+    description: A research report that fully answers the user's question, organized by sub-question, grounded in authoritative sources with inline citations, and closed by a confidence-and-gaps section.
+    rubric:
+      type: text
+      content: |-
+        - The report directly answers the question that was asked, organized by the sub-questions it was decomposed into.
+        - Every non-obvious claim has an inline citation, and the cited sources are authoritative for that claim (primary sources, official documentation, or peer-reviewed work where available).
+        - Disagreements between sources are surfaced rather than smoothed over, with a reasoned judgement on which source is more credible.
+        - The report ends with a confidence-and-gaps section that names where coverage was thin, where sources conflicted, and what remains uncertain.
